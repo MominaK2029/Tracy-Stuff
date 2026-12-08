@@ -5,7 +5,7 @@ bgcolor()
 # Creates background rectangle
 shape("turtle")
 pensize(5)
-speed(7)
+speed("fastest")
 penup()
 goto(-240, -270)
 pendown()
@@ -57,12 +57,14 @@ penup()
 
 # Shelves
 color("#59B8DD")
-goto(-240, 50)
+goto(-240, 60)
 pendown()
 left(180)
 pensize(8)
 forward(500)
 penup()
+left(-180)
+
 #Rectangle function
 def rectangle(x, y):
     goto(x, y)
@@ -89,15 +91,7 @@ book_list = {
     "The Book Theif" : "M. Zusak",
 }
 
-# set position / start
-xposition1 = -210
-xposition2 = 40
-yposition = 120
-yposition2 = 120
-line_space = 40
 
-x2 = -185
-y2 = 110
 
 #makes rectangles
 rectangle(-190, 190)
