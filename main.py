@@ -74,9 +74,9 @@ def rectangle(x, y):
 book_list = {
     "The Alchemyst" : "M. Scott",
     "Kane Chronicles" : "R. Riordan",
-    "Once Upon a Heart" : "S. Garber",
-    "You've reached Sam" : "D. Thao",
-    "What The River Knows" : "I. Ibañez",
+    "Librarian Spy" : "M. Martin",
+    "The Selection" : "K. Cass",
+    "The Book Theif" : "M. Zusak",
 }
 xposition1 = -210
 xposition2 = 40
@@ -91,12 +91,12 @@ y2 = 110
 
 rectangle(-190, 190)
 rectangle(-60, 190)
-rectangle(70, 190)
-rectangle(-190, 60)
-rectangle(-60, 60)
+rectangle(65, 190)
+rectangle(-190, 40)
+rectangle(-60, 40)
 
 
-color("white")
+color("#A6AAFF")
 goto(-190, 160)
 
 item = 0
@@ -107,12 +107,12 @@ y = 110
 for index, (name, author) in enumerate(book_list.items()):
     penup()
     goto(x, y)
-    write(f"{name} \n by \n {author}", font = ("Courier", 9, "bold"))
+    write(f"{name} \n by \n {author}", font = ("Courier", 8, "bold"))
     item += 1
     if item % 3 == 0:
-        x = -175
-        y -= 110
+        x = -185
+        y -= 150
     else:
-        x += 140
+        x += 126
 hideturtle()
 done()
